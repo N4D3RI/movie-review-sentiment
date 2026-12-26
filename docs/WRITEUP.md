@@ -46,9 +46,9 @@ where a regularized linear model wins, and it fits in seconds instead of minutes
 on the same number throughout and a constant prediction scores F1 0.00 with ROC AUC 0.50.
 Everything above that is real signal.
 
-![Class balance](figures/class_balance.png)
+![Class balance](../figures/class_balance.png)
 
-![Reviews and movies per year](figures/movies_and_reviews_per_year.png)
+![Reviews and movies per year](../figures/movies_and_reviews_per_year.png)
 
 ## Where it breaks
 
@@ -68,7 +68,7 @@ intent and the models mostly call them negative. A bag of words sees *wooden* an
 and has no way to weigh the clause that reverses the verdict, and *not bad* is understatement
 carried entirely by word order, which TF-IDF throws away.
 
-![Model 1 evaluation](figures/eval_model_1_nltk_tfidf_lr.png)
+![Model 1 evaluation](../figures/eval_model_1_nltk_tfidf_lr.png)
 
 ## What this means in production
 

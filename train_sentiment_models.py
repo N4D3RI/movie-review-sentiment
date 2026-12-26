@@ -21,6 +21,7 @@ import json
 import os
 
 import matplotlib
+
 matplotlib.use('Agg')
 
 import matplotlib.pyplot as plt
@@ -125,7 +126,7 @@ def lemmatize_corpus(nlp, texts, batch_size=256):
 def score_my_reviews(label, probabilities, texts):
     print()
     print(f'--- {label} on my own reviews ---')
-    for prob, text in zip(probabilities, texts):
+    for prob, text in zip(probabilities, texts, strict=True):
         print(f'{prob:.2f}:  {text[:100]}')
 
 
