@@ -9,7 +9,7 @@ Run:
     python explore_reviews.py
 
 The dataset path comes from the IMDB_REVIEWS_PATH environment variable and
-defaults to the location used on the TripleTen platform.
+defaults to data/imdb_reviews.tsv.
 """
 
 import json
@@ -23,7 +23,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-DATA_PATH = os.environ.get('IMDB_REVIEWS_PATH', '/datasets/imdb_reviews.tsv')
+DATA_PATH = os.environ.get('IMDB_REVIEWS_PATH', 'data/imdb_reviews.tsv')
 FIG_DIR = 'figures'
 RESULTS_DIR = 'results'
 

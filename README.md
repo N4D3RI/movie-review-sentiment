@@ -48,4 +48,4 @@ python train_sentiment_models.py
 
 **Stack:** scikit-learn, spaCy, NLTK, LightGBM
 
-**Data:** IMDB polarity reviews, 47,331 labeled, not included here. Code is [MIT](LICENSE).
+**Data:** IMDB polarity reviews, 47,331 labeled, not included here. They come from the [Large Movie Review Dataset](https://ai.stanford.edu/~amaas/data/sentiment/) (Maas et al., 2011). The scripts read a single TSV with review, pos and ds_part columns, saved as data/imdb_reviews.tsv or set with IMDB_REVIEWS_PATH. Code is [MIT](LICENSE).

@@ -13,7 +13,7 @@ Run:
     python train_sentiment_models.py
 
 The dataset path comes from the IMDB_REVIEWS_PATH environment variable and
-defaults to the location used on the TripleTen platform. The spaCy model is
+defaults to data/imdb_reviews.tsv. The spaCy model is
 downloaded with: python -m spacy download en_core_web_sm
 """
 
@@ -32,7 +32,7 @@ from sklearn.dummy import DummyClassifier
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 
-DATA_PATH = os.environ.get('IMDB_REVIEWS_PATH', '/datasets/imdb_reviews.tsv')
+DATA_PATH = os.environ.get('IMDB_REVIEWS_PATH', 'data/imdb_reviews.tsv')
 FIG_DIR = 'figures'
 RESULTS_DIR = 'results'
 SEED = 12345

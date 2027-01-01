@@ -105,8 +105,7 @@ python train_sentiment_models.py
 ```
 
 The dataset is the IMDB polarity set with 47,331 labelled reviews and a train and test
-split that ships with the data. The path defaults to the location used on the TripleTen
-platform, so set `IMDB_REVIEWS_PATH` if the file lives somewhere else.
+split that ships with the data. The path defaults to `data/imdb_reviews.tsv`, so set `IMDB_REVIEWS_PATH` if the file lives somewhere else.
 
 ## What I would do next
 

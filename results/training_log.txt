@@ -1,4 +1,4 @@
-Captured output of the approved notebook run on the TripleTen platform.
+Captured output of the original full notebook run.
 Kernel restarted, all cells run top to bottom, no errors.
 
 rows, columns: (47331, 17)

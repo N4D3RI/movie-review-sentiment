@@ -7,7 +7,7 @@
   "share_positive_train": 0.499,
   "share_positive_test": 0.498,
   "target_f1": 0.85,
-  "note": "Metrics as printed by the notebook run on the TripleTen platform, rounded to two decimals.",
+  "note": "Metrics as printed by the original full notebook run, rounded to two decimals.",
   "feature_counts": {
     "model_1_tfidf_on_normalized_text": 71531,
     "model_3_tfidf_on_spacy_lemmas": 59139
